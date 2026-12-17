@@ -1,2 +1,2 @@
-# vickykadaicenter.github.io
+# vickykadaicenter
 Vicky Kadai Center Official Website
